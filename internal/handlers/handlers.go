@@ -84,6 +84,7 @@ func UploadHandler(w http.ResponseWriter, r *http.Request) {
 	response := "Конвертация завершена успешно!\n\n" +
 		"Исходный файл: " + header.Filename + "\n" +
 		"Результат сохранен в: " + outputFilename + "\n\n" +
+		"Исходный текст:\n" + content + "\n\n" +
 		"Результат конвертации:\n" + result
 
 	w.Write([]byte(response))
